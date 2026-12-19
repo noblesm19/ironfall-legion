@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.DS_Store
+android/build/
+android/app/build/
+android/.gradle/
+android/local.properties
+android/*.keystore
+android/KEYSTORE_CREDENTIALS.txt
+.env.production
+.env.local
+*.log
